@@ -94,7 +94,7 @@ body.page-leave {
   .header {
     position: relative;        
     height: auto;              
-    min-height: 40px;          
+    min-height: 42px;          
     padding: auto;     
     overflow: visible;         
     box-sizing: border-box;
