@@ -347,6 +347,13 @@ body.page-leave {
   margin-top: -10px;
 }
 
+/* Responsif Hero-Intro */
+@media (max-width: 768px) {
+  .hero-intro {
+    margin-top: -10px;
+  }
+}
+
 /* PROFESSION */
 .hero-subtitle {
   font-family: var(--font-serif);
