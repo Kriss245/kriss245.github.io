@@ -290,10 +290,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const cards = document.querySelectorAll('.cert-card');
 
   // Pastikan elemen filter tersedia
-  if (!bar) {
-    console.error('Elemen #filterBar tidak ditemukan!');
-    return;
-  }
+  if (!bar) {return;}
 
   // Daftar kategori utama
   const categories = [
@@ -345,36 +342,34 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// Zoom layar gambar saat klik di sertifikat
+// Zoom gambar sertifikat saat diklik
 const certificateItems = document.querySelectorAll('.certificate-item img');
 const popup = document.querySelector('.certificate-popup');
-const popupImage = popup.querySelector('img');
-const closePopup = document.querySelector('.popup-close');
 
-certificateItems.forEach(img => {
-  img.addEventListener('click', () => {
-    popupImage.src = img.src;
-    popup.classList.add('active');
+if (popup) {
+  const popupImage = popup.querySelector('img');
+  const closePopup = popup.querySelector('.popup-close');
+
+  // Buka popup saat gambar diklik
+  certificateItems.forEach(img => {
+    img.addEventListener('click', () => {
+      popupImage.src = img.src;
+      popupImage.alt = img.alt;
+      popup.classList.add('active');
+    });
   });
-});
 
-closePopup.addEventListener('click', () => {
-  popup.classList.remove('active');
-});
-
-popup.addEventListener('click', e => {
-  if (e.target === popup) {
-    popup.classList.remove('active');
+  // Tutup melalui tombol close
+  if (closePopup) {
+    closePopup.addEventListener('click', () => {
+      popup.classList.remove('active');
+    });
   }
-});
 
-// Form kontak: membuka aplikasi email
-document.getElementById('contactForm').addEventListener('submit', e => {
-  e.preventDefault();
-  const nama = document.getElementById('nama').value;
-  const email = document.getElementById('email').value;
-  const pesan = document.getElementById('pesan').value;
-  const subject = encodeURIComponent('Pesan dari ' + nama);
-  const body = encodeURIComponent(pesan + '\n\nDari: ' + nama + ' (' + email + ')');
-  window.location.href = 'mailto:kristianabel20@gmail.com?subject=' + subject + '&body=' + body;
-});
+  // Tutup ketika area luar gambar diklik
+  popup.addEventListener('click', e => {
+    if (e.target === popup) {
+      popup.classList.remove('active');
+    }
+  });
+}
