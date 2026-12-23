@@ -290,7 +290,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const cards = document.querySelectorAll('.cert-card');
 
   // Pastikan elemen filter tersedia
-  if (!bar) {return;}
+  if (!bar) {
+    return;
+  }
 
   // Daftar kategori utama
   const categories = [
