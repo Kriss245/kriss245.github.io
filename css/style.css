@@ -2225,24 +2225,49 @@ html {
 .cert { text-align: center; }
 .cert-icon { font-size: 2.4rem; margin-bottom: 10px; }
 
-/* ---------- SLIDER SERTIFIKAT ---------- */
+/*--- Slider Sertifikat ---*/
 .certificate-slider {
   width: 100%;
-  overflow-x: auto;              
-  scrollbar-width: none;  
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+
   cursor: grab;
   user-select: none;
+  -webkit-user-select: none;
+
+  touch-action: pan-y;
+
   padding: 12px 4px 20px;
-  mask-image: linear-gradient(to right, transparent, #000 40px, #000 calc(100% - 40px), transparent);
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 40px, #000 calc(100% - 40px), transparent);
+  scroll-behavior: auto;
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 40px,
+    #000 calc(100% - 40px),
+    transparent
+  );
+
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 40px,
+    #000 calc(100% - 40px),
+    transparent
+  );
 }
 
-.certificate-slider::-webkit-scrollbar { 
-  display: none; 
-}  
+.certificate-slider::-webkit-scrollbar {
+  display: none;
+}
 
-.certificate-slider.dragging { 
-  cursor: grabbing; 
+.certificate-slider.dragging {
+  cursor: grabbing;
+  scroll-behavior: auto;
+  scroll-snap-type: none;
 }
 
 .certificate-track {
@@ -2251,15 +2276,10 @@ html {
   width: max-content;
 }
 
-.certificate-slider:hover .certificate-track {
-  animation-play-state: paused;
-}
-
 .certificate-item {
   width: 350px;
   flex-shrink: 0;
   cursor: zoom-in;
-
   display: flex;
   flex-direction: column;
   background: var(--card-bg);
@@ -2267,8 +2287,9 @@ html {
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 4px 14px rgba(155, 72, 25, 0.12);
-
-  transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s;
+  transition:
+    transform .35s cubic-bezier(.2, .7, .2, 1),
+    box-shadow .35s;
 }
 
 .certificate-item:hover {
@@ -2281,15 +2302,28 @@ html {
   aspect-ratio: 1.414 / 1;
   object-fit: contain;
   display: block;
+
   -webkit-user-drag: none;
+  pointer-events: none;
 }
 
-@keyframes certificate-scroll {
-  from {
-    transform: translateX(0);
+/* RESPONSIVE SLIDER SERTIFIKAT */
+@media (max-width: 768px) {
+  .certificate-slider {
+    padding: 12px 15px 20px;
   }
-  to {
-    transform: translateX(-50%);
+
+  .certificate-track {
+    gap: 15px;
+  }
+
+  .certificate-item {
+    width: 85vw;
+    max-width: 350px;
+  }
+
+  .certificate-item:hover {
+    transform: none;
   }
 }
 

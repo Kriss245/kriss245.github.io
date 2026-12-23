@@ -36,7 +36,7 @@ if ((path === '/' || path.endsWith('/index.html')) && location.hash) {
   if (target) setActive(target);
 }
 
-// Slider sertifikat: auto-scroll + drag
+// Slider Sertifikat: Auto-scroll + Drag + Swipe
 document.addEventListener('DOMContentLoaded', () => {
   const slider = document.querySelector('.certificate-slider');
   if (!slider) return;
@@ -44,59 +44,120 @@ document.addEventListener('DOMContentLoaded', () => {
   const track = slider.querySelector('.certificate-track');
   if (!track) return;
 
-  track.innerHTML += track.innerHTML;   
+  // Gandakan konten untuk infinite loop
+  track.innerHTML += track.innerHTML;
 
   const speed = 0.6;
+
   let paused = false;
   let isDown = false;
   let startX = 0;
   let startScroll = 0;
   let moved = false;
-  let pos = slider.scrollLeft;
+  let resumeTimer;
+  let animationId;
 
+  // Auto-scroll
   function loop() {
     const half = track.scrollWidth / 2;
-    if (!paused && !isDown) {
-      pos += speed;
-      if (pos >= half) pos -= half;
-      slider.scrollLeft = pos;
-    } else {
-      pos = slider.scrollLeft;
+
+    if (!paused && !isDown && half > 0) {
+      slider.scrollLeft += speed;
+
+      if (slider.scrollLeft >= half) {
+        slider.scrollLeft -= half;
+      }
     }
-    if (slider.scrollLeft >= half) slider.scrollLeft -= half;
-    requestAnimationFrame(loop);
+
+    animationId = requestAnimationFrame(loop);
   }
-  requestAnimationFrame(loop);
 
-  slider.addEventListener('mouseenter', () => (paused = true));
-  slider.addEventListener('mouseleave', () => {
-    paused = false;
-    isDown = false;
-    slider.classList.remove('dragging');
-  });
+  animationId = requestAnimationFrame(loop);
 
-  slider.addEventListener('mousedown', (e) => {
+  // Hentikan sementara auto-scroll
+  function pauseAutoScroll() {
+    paused = true;
+    clearTimeout(resumeTimer);
+  }
+
+  // Jalankan kembali setelah interaksi selesai
+  function resumeAutoScroll() {
+    clearTimeout(resumeTimer);
+
+    resumeTimer = setTimeout(() => {
+      if (!isDown) {
+        paused = false;
+      }
+    }, 1500);
+  }
+
+  // Mulai drag / swipe
+  function startDrag(e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+
+    pauseAutoScroll();
+
     isDown = true;
     moved = false;
-    startX = e.pageX;
+
+    startX = e.clientX;
     startScroll = slider.scrollLeft;
+
     slider.classList.add('dragging');
-  });
 
-  window.addEventListener('mouseup', () => {
-    isDown = false;
-    slider.classList.remove('dragging');
-  });
+    if (e.pointerType === 'mouse') {
+      slider.setPointerCapture(e.pointerId);
+    }
+  }
 
-  slider.addEventListener('mousemove', (e) => {
+  // Gerakkan slider
+  function moveDrag(e) {
     if (!isDown) return;
-    const dx = e.pageX - startX;
-    if (Math.abs(dx) > 5) moved = true;
-    slider.scrollLeft = startScroll - dx;
+
+    const dx = e.clientX - startX;
+
+    if (Math.abs(dx) > 5) {
+      moved = true;
+    }
+
+    if (moved) {
+      slider.scrollLeft = startScroll - dx;
+    }
+  }
+
+  // Selesaikan drag / swipe
+  function endDrag() {
+    if (!isDown) return;
+
+    isDown = false;
+
+    slider.classList.remove('dragging');
+
+    resumeAutoScroll();
+  }
+
+  // Pointer Events untuk mouse dan touchscreen
+  slider.addEventListener('pointerdown', startDrag);
+  slider.addEventListener('pointermove', moveDrag);
+  slider.addEventListener('pointerup', endDrag);
+  slider.addEventListener('pointercancel', endDrag);
+  slider.addEventListener('lostpointercapture', endDrag);
+
+  // Pause saat mouse berada di atas slider
+  slider.addEventListener('mouseenter', pauseAutoScroll);
+  slider.addEventListener('mouseleave', () => {
+    if (!isDown) {
+      resumeAutoScroll();
+    }
   });
 
-  slider.addEventListener('click', (e) => {
-    if (moved) { e.stopPropagation(); e.preventDefault(); }
+  // Cegah klik setelah drag
+  slider.addEventListener('click', e => {
+    if (moved) {
+      e.preventDefault();
+      e.stopPropagation();
+      moved = false;
+    }
   }, true);
 });
 
@@ -224,55 +285,63 @@ if (videoModal) {
 }
 
 // Filter Berdasarkan Kategori Sertifikat
-const bar = document.getElementById('filterBar');
-const cards = document.querySelectorAll('.cert-card');
+document.addEventListener('DOMContentLoaded', () => {
+  const bar = document.getElementById('filterBar');
+  const cards = document.querySelectorAll('.cert-card');
 
-// Daftar kategori utama
-const categories = [
-  { id: 'all', name: 'All' },
-  { id: 'sertifikasi', name: 'Sertifikasi' },
-  { id: 'akademik', name: 'Akademik & Bahasa' },
-  { id: 'magang', name: 'Magang & Kepanitiaan' },
-  { id: 'pelatihan', name: 'Pelatihan & Workshop' },
-  { id: 'seminar', name: 'Seminar & Webinar' }
-];
+  // Pastikan elemen filter tersedia
+  if (!bar) {
+    console.error('Elemen #filterBar tidak ditemukan!');
+    return;
+  }
 
-// Buat tombol filter
-categories.forEach(cat => {
-  const btn = document.createElement('button');
+  // Daftar kategori utama
+  const categories = [
+    { id: 'all', name: 'All' },
+    { id: 'sertifikasi', name: 'Sertifikasi' },
+    { id: 'akademik', name: 'Akademik & Bahasa' },
+    { id: 'magang', name: 'Magang & Kepanitiaan' },
+    { id: 'pelatihan', name: 'Pelatihan & Workshop' },
+    { id: 'seminar', name: 'Seminar & Webinar' }
+  ];
 
-  btn.type = 'button';
-  btn.className = 'filter-btn' + (cat.id === 'all' ? ' active' : '');
-  btn.textContent = cat.name;
-  btn.dataset.filter = cat.id;
+  // Buat tombol filter
+  categories.forEach(cat => {
+    const btn = document.createElement('button');
 
-  bar.appendChild(btn);
-});
+    btn.type = 'button';
+    btn.className = 'filter-btn' + (cat.id === 'all' ? ' active' : '');
+    btn.textContent = cat.name;
+    btn.dataset.filter = cat.id;
 
-// Filter saat diklik
-bar.addEventListener('click', e => {
-  const btn = e.target.closest('.filter-btn');
-
-  if (!btn || btn.classList.contains('active')) return;
-
-  bar.querySelectorAll('.filter-btn').forEach(b => {
-    b.classList.remove('active');
+    bar.appendChild(btn);
   });
 
-  btn.classList.add('active');
+  // Filter saat diklik
+  bar.addEventListener('click', e => {
+    const btn = e.target.closest('.filter-btn');
 
-  cards.forEach(card => {
-    const show =
-      btn.dataset.filter === 'all' ||
-      card.dataset.category === btn.dataset.filter;
+    if (!btn || btn.classList.contains('active')) return;
 
-    card.classList.remove('filter-enter');
-    card.classList.toggle('hide', !show);
+    bar.querySelectorAll('.filter-btn').forEach(b => {
+      b.classList.remove('active');
+    });
 
-    if (show) {
-      void card.offsetWidth;
-      card.classList.add('filter-enter');
-    }
+    btn.classList.add('active');
+
+    cards.forEach(card => {
+      const show =
+        btn.dataset.filter === 'all' ||
+        card.dataset.category === btn.dataset.filter;
+
+      card.classList.remove('filter-enter');
+      card.classList.toggle('hide', !show);
+
+      if (show) {
+        void card.offsetWidth;
+        card.classList.add('filter-enter');
+      }
+    });
   });
 });
 
