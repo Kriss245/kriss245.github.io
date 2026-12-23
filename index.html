@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kristian Abel B. | Web Developer Portofolio</title>
+  <meta name="description" content="Portofolio Kristian, Web Developer.">
+  <link rel="icon" type="image/svg+xml" href="/image/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <a href="/index.html" class="logo" aria-label="Beranda">
+      <img src="/image/logo.svg" alt="Logo KA">
+      <p>Kristian Abel</p>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="/index.html" class="active">Beranda</a>
+      <a href="/pages/portofolio.html">Portofolio</a>
+      <a href="/pages/sertifikat.html">Sertifikat</a>
+      <a href="/index.html#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+      <!-- BERANDA / LANDING -->
+      <section id="beranda" class="hero">
+
+        <!-- BACKGROUND DECORATIONS -->
+        <div class="hero-decoration" aria-hidden="true">
+          <div class="hero-orbit orbit-left"></div>
+          <div class="hero-orbit orbit-right">
+            <span class="orbit-dot"></span>
+          </div>
+          <div class="shape-large"></div>
+          <div class="shape-small"></div>
+          <span class="floating-dot dot-one"></span>
+          <span class="floating-dot dot-two"></span>
+          <span class="floating-dot dot-three"></span>
+          <span class="floating-star">✳</span>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="hero-content">
+
+          <h1 class="hero-title">
+            <span class="hero-greeting">Halo, saya</span>
+
+            <span class="hero-name">
+              <span class="accent-loop">
+                Kristian
+                <svg class="loop-scribble"
+                  viewBox="0 0 340 100"
+                  preserveAspectRatio="none"
+                  aria-hidden="true">
+                  <path pathLength="1"
+                    d="M40 78 C5 60, 10 20, 90 10 C170 0, 300 8, 328 40 C350 68, 260 92, 160 92 C80 92, 20 80, 30 48 C36 28, 70 16, 110 12" />
+                </svg>
+              </span>
+             Abel Baptista
+            </span>
+          </h1>
+
+          <div class="hero-intro">
+            <p class="hero-subtitle">Web Developer</p>
+
+            <p class="hero-description">
+              Menghadirkan ide menjadi solusi digital melalui perpaduan teknologi, kreativitas, dan inovasi
+            </p>
+          </div>
+
+          <a href="#tentang" class="explore">
+            <span class="explore-text">Jelajahi Karya Saya</span>
+            <span class="explore-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4V19 M6 13L12 19L18 13"/>
+              </svg>
+            </span>
+          </a>
+
+        </div>
+
+      </section>
+
+      <!-- TENTANG SAYA -->
+      <section class="about-section" id="tentang">
+
+        <!-- Intro -->
+        <div class="about">
+          <div class="about-text">
+            <p class="about-eyebrow">Profil</p>
+            <h2 class="about-title">
+              <span class="accent">Tentang
+                <svg class="scribble" viewBox="0 0 340 100" preserveAspectRatio="none" aria-hidden="true">
+                  <path pathLength="1" d="M40 78 C5 60,10 20,90 10 C170 0,300 8,328 40 C350 68,260 92,160 92 C80 92,20 80,30 48 C36 28,70 16,110 12"/>
+                </svg></span>Saya
+            </h2>
+            <p class="about-desc">Lulusan Teknik Informatika dengan fokus pada pengembangan web serta mengutamakan ketelitian dan kenyamanan pengguna. Memiliki pengalaman magang sebagai Web Developer di Solo Technopark dan mengerjakan berbagai proyek selama perkuliahan, mulai dari perancangan antarmuka menggunakan Figma hingga implementasi website yang responsif dan mudah digunakan. Saya senang mempelajari hal-hal baru, mengeksplorasi teknologi, dan mengembangkan kemampuan untuk menciptakan solusi digital yang fungsional dan bermanfaat.</p>
+          </div>
+
+          <!-- Sisi kanan: ringkasan singkat -->
+          <aside class="about-aside" aria-label="Ringkasan">
+            <div class="aside-card">
+              <p class="aside-eyebrow">Sekilas</p>
+              <ul class="stat-grid">
+                <li>
+                  <span class="stat-num">3.95</span>
+                  <span class="stat-label">IPK</span>
+                </li>
+                <li>
+                  <span class="stat-num">2</span>
+                  <span class="stat-label">Publikasi Ilmiah</span>
+                </li>
+                <li>
+                  <span class="stat-num">15</span>
+                  <span class="stat-label">Sertifikat</span>
+                </li>
+                <li>
+                  <span class="stat-num">5</span>
+                  <span class="stat-label">Portofolio</span>
+                </li>
+              </ul>
+
+              <div class="aside-focus">
+                <span class="aside-focus-label">Fokus</span>
+                <ul class="focus-chips">
+                  <li>Web Development</li>
+                  <li>Desain UI/UX</li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Pengalaman, teknologi, publikasi -->
+        <div class="about-dark">
+          <div class="about-dark-inner">
+
+            <!-- Pendidikan & Magang -->
+            <div class="exp-grid">
+              <article class="exp-card">
+                <h3 class="exp-category">Pendidikan</h3>
+                <div class="exp-icon">
+                  <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle cx="40" cy="40" r="39" fill="#e0922f"/>
+                    <circle cx="40" cy="40" r="34" fill="#ffffff" stroke="#fbe9d0" stroke-width="2"/>
+                    <!-- LOGO KAMPUS: ganti path gambarnya -->
+                  <image href="/image/udb.svg" x="20" y="20" width="40" height="40" preserveAspectRatio="xMidYMid meet"/>
+                  </svg>
+                </div>
+
+                <h3 class="exp-name">Universitas Duta<br>Bangsa Surakarta</h3>
+                <hr class="exp-line">
+                <p class="exp-role">S1 - Teknik Informatika</p>
+                <p class="exp-date">September 2022 - Agustus 2026</p>
+
+                <div class="exp-extra">
+                  <div class="exp-ipk">
+                    <span class="exp-ipk-label">IPK</span>
+                    <span class="exp-ipk-value">3.95</span>
+                    <span class="exp-ipk-scale">/ 4.00</span>
+                  </div>
+                  <div class="exp-thesis">
+                    <span class="exp-thesis-label">Judul Skripsi</span>
+                    <p class="exp-thesis-title">Pengembangan Model Prediksi Emisi Karbon Dioksida (CO₂) dan Rekomendasi Kendaraan Rendah Emisi dengan <em>Random Forest Regression</em> dan <em>Content-based Filtering</em></p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="exp-card">
+                <h3 class="exp-category">Magang</h3>
+                  <div class="exp-icon">
+                    <svg viewBox="0 0 80 80" aria-hidden="true">
+                      <circle cx="40" cy="40" r="37" fill="#e0922f"/>
+                      <circle cx="40" cy="40" r="32" fill="#ffffff" stroke="#fbe9d0" stroke-width="1.5"/>
+
+                      <!-- LOGO TEMPAT MAGANG: ganti path gambarnya -->
+                      <image href="/image/stp.svg"
+                            x="15" y="15" width="50" height="50"
+                            preserveAspectRatio="xMidYMid meet"/>
+                    </svg>
+                  </div>
+
+                <h3 class="exp-name">UPTD Kawasan Sains dan<br>Teknologi Solo Technopark</h3>
+                <hr class="exp-line">
+                <p class="exp-role">Divisi Riset Inkubator dan Bisnis Teknologi (IBT) - Internship</p>
+                <p class="exp-date">Agustus 2025 - Desember 2025</p>
+
+                <!-- Capaian magang -->
+                <div class="exp-extra">
+                  <span class="exp-thesis-label exp-extra-label">Capaian</span>
+                  <ul class="exp-achievements">
+                    <li>
+                      <strong>Website Solo Techno Incubator &amp; Solo Techno-CBT</strong>
+                      <span class="ach-tag">Pengembangan Web</span>
+                    </li>
+                    <li>
+                      <strong>UI/UX reservasi lapangan olahraga Solo Technopark</strong>
+                      <span class="ach-tag">Desain UI/UX</span>
+                    </li>
+                    <li>
+                      <strong>Panitia pelatihan Wirausaha Berdampak, Cyber Security, dan Program Edublox (Edukasi Lewat Roblox)</strong>
+                      <span class="ach-tag">Kepanitiaan</span>
+                    </li>
+                    <li>
+                      <strong>Master of Ceremony, Innovation & Cultural Visit - ICSIE AABI AIBI SUMMIT 2025</strong>
+                      <span class="ach-tag">Public Speaking</span>
+                  </ul>
+                </div>
+              </article>
+            </div>
+
+            <!-- Teknologi -->
+            <article class="exp-card exp-wide">
+              <h3 class="exp-category">Teknologi yang Dikuasai</h3>
+              <div class="tech-groups">
+                <div class="tech-group">
+                  <span class="tech-group-label">Bahasa Pemrograman</span>
+                  <ul class="tech-list">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Javascript</li> <br>
+                    <li>PHP</li>
+                    <li>Python</li>
+                  </ul>
+                </div>
+                <div class="tech-group">
+                  <span class="tech-group-label">Framework &amp; Database</span>
+                  <ul class="tech-list">
+                    <li>Laravel</li>
+                    <li>Next.js</li>
+                    <li>Express.js</li>
+                    <li>Bootstrap</li>
+                    <li>MySQL</li>
+                    <li>Firebase</li>
+                  </ul>
+                </div>
+                <div class="tech-group">
+                  <span class="tech-group-label">Tools</span>
+                  <ul class="tech-list">
+                    <li>Git &amp; GitHub</li>
+                    <li>Figma</li>
+                    <li>Visual Studio Code</li>
+                    <li>Draw.io</li>
+                    <li>XAMPP</li>
+                    <li>Google Colab</li>
+                    <li>AI Tools (Claude, ChatGPT, Gemini)</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- Publikasi -->
+            <article class="exp-card exp-wide">
+              <h3 class="exp-category">Publikasi Ilmiah</h3>
+              <ul class="pub-list">
+                <li class="pub-item">
+                  <span class="pub-badge pub-badge--sinta">Jurnal SINTA 4</span>
+                  <p class="pub-title">Pengembangan Model Prediksi Emisi Karbon Dioksida (CO₂) dan Rekomendasi Kendaraan Rendah Emisi dengan <em>Random Forest Regression</em> dan <em>Content-based Filtering</em></p>
+                  <p class="pub-meta">JATI (Jurnal Teknik Informatika) &middot; Vol. X, No. X &middot; 2026</p>
+                  <a class="pub-link" href="https://ejournal.itn.ac.id/index.php/jati/article/view/18852" target="_blank" rel="noopener">Lihat artikel &rarr;</a>
+                </li>
+                <li class="pub-item">
+                  <span class="pub-badge">Prosiding SENATIB</span>
+                  <p class="pub-title">Prototipe Sistem Pendeteksi Anomali Berbasis Website Dengan Integrasi IoT untuk Keamanan Area Kebun</p>
+                  <p class="pub-meta">Seminar Nasional Teknologi Informasi dan Bisnis (SENATIB) &middot; 2025</p>
+                  <a class="pub-link" href="https://ojs.udb.ac.id/Senatib/article/view/5471" target="_blank" rel="noopener">Lihat artikel &rarr;</a>
+                </li>
+              </ul>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+     <!-- GALERI -->
+     <section id="portofolio" class="section">
+      <h2 class="section-title">Dokumentasi</h2>
+      <p class="section-desc">Beberapa dokumentasi kegiatan-kegiatan saya.</p>
+      <svg class="underline-scribble" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true">
+        <path class="l1" d="M2 9 C40 5, 120 4, 198 8" />
+        <path class="l2" d="M34 19 C64 16, 100 15, 138 18" />
+      </svg>
+      
+      <br>
+
+      <div class="gallery-grid">
+        <figure class="gcard">
+          <div> 
+            <img src="/image/galeri/mc-aabi.jpg" alt="Master of Ceremony, Innovation & Cultural Visit - ICSIE AABI AIBI SUMMIT 2025"> 
+          </div>
+          <figcaption>
+            <strong>Master of Ceremony, Innovation & Cultural Visit - ICSIE AABI AIBI SUMMIT 2025</strong>
+            <span>Public Speaking</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gcard">
+          <div> 
+            <img src="/image/galeri/tim-ibt.jpg" alt="Tim Divisi Riset Inkubator Bisnis dan Teknologi (IBT) Solo Technopark"> 
+          </div>
+          <figcaption>
+            <strong>Tim Divisi Riset Inkubator Bisnis dan Teknologi Solo Technopark</strong>
+            <span>Magang</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gcard">
+          <div> 
+            <img src="/image/galeri/pelatihan-wirausaha-berdampak.jpg" alt="Pelatihan Wirausaha Berdampak"> 
+          </div>
+          <figcaption>
+            <strong>Panitia Pelatihan Wirausaha Berdampak</strong>
+            <span>Kepanitiaan</span>
+          </figcaption>
+        </figure>
+
+        <!-- Ganti nama file, judul, dan kategori di bawah ini -->
+        <figure class="gcard">
+          <div> 
+            <img src="/image/galeri/web-dev-ibt.jpg" alt="Rapat Bersama Tim IBT Terkait Pengembangan Web"> 
+          </div>
+          <figcaption>
+            <strong>Rapat Bersama Tim IBT Terkait Pengembangan Web</strong>
+            <span>Rapat Koordinasi Tim</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gcard">
+          <div> 
+            <img src="/image/galeri/pelatihan-cyber-security.jpg" alt="Pelatihan Cyber Security"> 
+          </div>
+          <figcaption>
+            <strong>Panitia Pelatihan Cyber Security</strong>
+            <span>Kepanitiaan</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gcard">
+          <div> 
+            <img src="/image/galeri/pelatihan-edublox.jpg" alt="Pelatihan Program Edublox (Edukasi Lewat Roblox)"> 
+          </div>
+          <figcaption>
+            <strong>Panitia Program Edublox (Edukasi Lewat Roblox)</strong>
+            <span>Kepanitiaan</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- POPUP GAMBAR -->
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <div class="lightbox-box">
+          <button class="lightbox-close" id="lightboxClose" aria-label="Tutup gambar">&times;</button>
+          <img src="" alt="" id="lightboxImg">
+        </div>
+      </div>          
+     </div>
+     </section>
+
+     <!-- SERTIFIKAT -->
+     <div id="sertifikat" class="section certificate">
+      <h2 class="section-title">Sertifikat</h2>
+      <p class="section-desc">Beberapa sertifikat yang telah saya peroleh.</p>
+      <svg class="underline-scribble" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true">
+        <path class="l1" d="M2 9 C40 5, 120 4, 198 8" />
+        <path class="l2" d="M34 19 C64 16, 100 15, 138 18" />
+      </svg>
+
+      <!-- Certificate Slider -->
+      <div class="certificate-slider">
+        <div class="certificate-track">
+          <div class="certificate-item">
+            <img src="/image/sertifikat/lsp-jwp.jpg" alt="Sertifikat 1">
+          </div>
+
+          <div class="certificate-item">
+            <img src="/image/sertifikat/ept.jpg" alt="Sertifikat 2">
+          </div>
+
+          <div class="certificate-item">
+            <img src="/image/sertifikat/magang.jpg" alt="Sertifikat 3">
+          </div>
+
+          <div class="certificate-item">
+            <img src="/image/sertifikat/edublox.jpg" alt="Sertifikat 4">
+          </div>
+        </div>
+      </div>
+
+      <div class="card-action">
+        <a href="/pages/sertifikat.html" class="btn">
+          Lihat Selengkapnya
+          <span class="btn-arrow">&rarr;</span>
+        </a>
+      </div>
+
+      <!-- POPUP GAMBAR -->
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <div class="lightbox-box">
+          <button class="lightbox-close" id="lightboxClose" aria-label="Tutup gambar">&times;</button>
+          <img src="" alt="" id="lightboxImg">
+        </div>
+      </div>
+
+      </div>
+    </section>
+
+    <!-- PORTOFOLIO -->
+    <section id="portofolio" class="section">
+      <h2 class="section-title">Portofolio</h2>
+      <p class="section-desc">Beberapa proyek yang pernah saya kerjakan.</p>
+      <svg class="underline-scribble" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true">
+        <path class="l1" d="M2 9 C40 5, 120 4, 198 8" />
+        <path class="l2" d="M34 19 C64 16, 100 15, 138 18" />
+      </svg>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-ibt/landing-page-st-ibt.png" alt="Tampilan Landing Page"> 
+          </div>
+          <h3>Solo Techno Incubator <br> (Sistem Inkubator dan Bisnis Teknologi)</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-cbt/landing-page-st-cbt.png" alt="Tampilan Landing Page"> 
+          </div>
+          <h3>Solo Techno-CBT <br> (Sistem Computer Based Test)</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/sipograf/landing-page-sipograf.png" alt="Tampilan Landing Page"> 
+          </div>
+          <h3>Sipograf <br> (Sistem Posyandu dengan Grafik KMS)</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-court/landing-page-st-court.jpg" alt="Tampilan Landing Page"> 
+          </div>
+          <h3>Solo Techno Court <br> (Sistem Reservasi Lapangan Olahraga Solo Technopark)</h3>
+        </article>
+      </div>
+
+      <div class="card-action">
+        <a href="/pages/portofolio.html" class="btn">
+          Lihat Selengkapnya
+          <span class="btn-arrow">&rarr;</span>
+        </a>
+      </div>
+
+      <!-- POPUP GAMBAR -->
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <div class="lightbox-box">
+          <button class="lightbox-close" id="lightboxClose" aria-label="Tutup gambar">&times;</button>
+          <img src="" alt="" id="lightboxImg">
+        </div>
+      </div>
+
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="section contact">
+      <div class="contact-hero">
+        <h2 class="contact-headline">
+          Mari berkolaborasi<br class="br-lg"> membangun solusi<br class="br-lg"> digital yang
+          <span class="accent">
+            bermanfaat
+            <svg class="scribble" viewBox="0 0 340 100" preserveAspectRatio="none" aria-hidden="true">
+              <path pathLength="1" d="M40 78 C5 60, 10 20, 90 10 C170 0, 300 8, 328 40 C350 68, 260 92, 160 92 C80 92, 20 80, 30 48 C36 28, 70 16, 110 12" />
+            </svg>
+          </span>
+        </h2>
+
+        <img class="contact-photo" src="/image/kontak.png" alt="Bekerja di laptop">
+      </div>
+
+      <!-- garis pemisah dengan ornamen -->
+      <div class="divider" aria-hidden="true">
+        <span class="line"></span>
+        <svg class="ornament" viewBox="0 0 120 40" aria-hidden="true">
+          <!-- bunga/fleur di tengah -->
+          <path d="M60 4 C54 12, 54 20, 60 26 C66 20, 66 12, 60 4 Z" />
+          <path d="M60 26 C50 24, 42 14, 30 16 C38 18, 44 26, 54 30 C56 31, 58 30, 60 26 Z" />
+          <path d="M60 26 C70 24, 78 14, 90 16 C82 18, 76 26, 66 30 C64 31, 62 30, 60 26 Z" />
+          <path d="M60 30 C56 34, 56 37, 60 38 C64 37, 64 34, 60 30 Z" />
+          <!-- titik kecil di kiri dan kanan -->
+          <circle cx="20" cy="20" r="2.5" />
+          <circle cx="100" cy="20" r="2.5" />
+        </svg>
+        <span class="line"></span>
+      </div>
+      
+      <!-- kontak media sosial -->
+      <p class="contact-label">Lihat karya saya lainnya di sosial media:</p>
+
+      <ul class="contact-socials">
+        <li>
+          <a href="https://www.linkedin.com/in/kristianabel/" target="_blank" rel="noopener">
+            <span class="icon"><img src="/image/sosmed/linkedln.svg" alt=""></span>
+            linkedin.com/in/kristianabel
+          </a>
+        </li>
+        <li>
+          <a href="mailto:kristianabel20@gmail.com">
+            <span class="icon"><img src="/image/sosmed/email.svg" alt=""></span>
+            kristianabel20@gmail.com
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Kriss245" target="_blank" rel="noopener">
+            <span class="icon"><img src="/image/sosmed/github.svg" alt=""></span>
+            github.com/Kriss245
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Kristian Abel Baptista</p>
+  </footer>
+
+  <!-- TOMBOL SCROLL KE ATAS -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <script src="js/script.js"></script>
+
+  <!-- otomatis menyesuaikan tahun secara real-time di footer -->
+  <script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sertifikat</title>
+    <link rel="icon" type="image/svg+xml" href="/image/logo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <a href="/index.html" class="logo" aria-label="Beranda">
+      <img src="/image/logo.svg" alt="Logo KA">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="/index.html">Beranda</a>
+      <a href="/pages/portofolio.html">Portofolio</a>
+      <a href="/pages/sertifikat.html" class="active">Sertifikat</a>
+      <a href="/index.html#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sertifikat" class="section">
+      <h2 class="section-title">Sertifikat</h2>
+      <p class="section-desc">Beberapa sertifikat yang telah saya peroleh.</p>
+      <svg class="underline-scribble" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true">
+        <path class="l1" d="M2 9 C40 5, 120 4, 198 8" />
+        <path class="l2" d="M34 19 C64 16, 100 15, 138 18" />
+      </svg>
+
+      <br>
+
+      <div class="filter-bar" id="filterBar"></div> 
+      
+      <br>
+
+      <div class="cert-grid">
+        <article class="cert-card reveal" data-category="sertifikasi">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/lsp-jwp.jpg" alt="Sertifikat Junior Web Programmer">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Sertifikasi</span>
+            <h3>Junior Web Programmer</h3>
+            <p class="cert-meta">Badan Nasional Sertifikasi Profesi (BNSP)<br><strong>Juni 2026</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="akademik">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/ept.jpg" alt="Sertifikat EPT">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Bahasa</span>
+            <h3>English Proficiency Test (EPT)</h3>
+            <p class="cert-meta">Language Training Center Duta Bangsa Unversity<br><strong>Oktober 2026</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="magang">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/magang.jpg" alt="Sertifikat Magang">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Magang</span>
+            <h3>Internship Riset, Inkubator Bisnis dan Teknologi</h3>
+            <p class="cert-meta">UPTD Kawasan Sains dan Teknologi Solo Technopark<br><strong>Agustus 2025 - Desember 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="magang"> 
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/pelatihan-wirausaha-berdampak.jpeg" alt="Sertifikat Pelatihan Wirausaha Berdampak">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Kepanitiaan</span>
+            <h3>Pelatihan Wirausaha Berdampak</h3>
+            <p class="cert-meta">Divisi Riset Inkubator Bisnis dan Teknologi <br>Solo Technopark<br><strong>September 2025 - November 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="magang">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/edublox.jpg" alt="Sertifikat Edublox">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Kepanitiaan</span>
+            <h3>Ekstrakurikuler Program Edublox (Edukasi Lewat Roblox)</h3>
+            <p class="cert-meta">UPTD Kawasan Sains dan Teknologi Solo Technopark<br><strong>Oktober 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="pelatihan">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/codelab.png" alt="Sertifikat Codelab">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Workshop</span>
+            <h3>Machine Learning Workshop: From Concept to Real-World Application</h3>
+            <p class="cert-meta">Codelab Studio Indonesia<br><strong>Februari 2026</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="pelatihan">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/kumpul-id.png" alt="Sertifikat Kumpul.ID">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Pelatihan</span>
+            <h3>AI Ignition Training: From Basic to Breakthrough in AI</h3>
+            <p class="cert-meta">KUMPUL.ID<br><strong>Oktober 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="akademik">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/pemakalah-senatib.png" alt="Sertifikat Pemakalah Senatib">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Akademik</span>
+            <h3>Prototipe Sistem Deteksi Anomali Berbasis Web dan IoT untuk Keamanan Area Kebun</h3>
+            <p class="cert-meta">Seminar Nasional Teknologi Informasi dan Bisnis (SENATIB)<br><strong>Juli 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="pelatihan">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/revou.png" alt="Sertifikat Revou">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Pelatihan</span>
+            <h3>Intro to Software Engineering</h3>
+            <p class="cert-meta">RevoU Coding Camp<br><strong>Juli 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="pelatihan">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/cyber-academy.jpeg" alt="Sertifikat Cyber Academy">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Pelatihan</span>
+            <h3>Introduction to Information Security Course</h3>
+            <p class="cert-meta">Cyber Academy<br><strong>Juni 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="seminar">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/vl-udb.png" alt="Sertifikat VL-UDB">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Seminar</span>
+            <h3>The Effect of Computer Science in Sustainability Development</h3>
+            <p class="cert-meta">Duta Bangsa University Surakarta of Indonesia<br><strong>Juni 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="seminar">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/snh-udb.png" alt="Sertifikat SNH-UDB">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Seminar</span>
+            <h3>Secure The Future: Strategi Keamanan di Era Inovasi Digital</h3>
+            <p class="cert-meta">Himpunan Mahasiswa Prodi Teknik Informatika - Universitas Duta Bangsa Surakarta<br><strong>Juni 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="seminar">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/ai-udb.png" alt="Sertifikat AI-UDB">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Webinar</span>
+            <h3>AI Untuk Programmer: Menulis Kode Dalam Sekejap</h3>
+            <p class="cert-meta">Universitas Duta Bangsa Surakarta<br><strong>Juni 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="seminar">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/ies-udb.png" alt="Sertifikat IES-UDB">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Seminar</span>
+            <h3>Information Technology Based Entrepreneurship and Global Competitive Halal Products</h3>
+            <p class="cert-meta">Universitas Duta Bangsa Surakarta<br><strong>Mei 2025</strong></p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" data-category="seminar">
+          <div class="cert-thumb">
+            <img src="/image/sertifikat/semnasa.png" alt="Sertifikat Semnasa">
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Seminar</span>
+            <h3>Kecerdasan Buatan dan Keamanan Siber dalam Ekonomi Kreatif di Era Digital</h3>
+            <p class="cert-meta">Seminar Nasional Amikom Surakarta (SEMNASA)<br><strong>November 2024</strong></p>
+          </div>
+        </article>
+      </div>
+      
+      <!-- TOMBOL KEMBALI -->
+      <div class="card-action">
+        <a href="/index.html" class="btn btn-back">Kembali</a>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Kristian Abel Baptista</p>
+  </footer>
+
+  <!-- TOMBOL KE ATAS -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+  
+  <!-- POPUP GAMBAR -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-box">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Tutup gambar">&times;</button>
+      <img src="" alt="" id="lightboxImg">
+    </div>
+  </div>
+
+  <script src="/js/script.js"></script>
+
+  <!-- otomatis menyesuaikan tahun secara real-time di footer -->
+  <script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

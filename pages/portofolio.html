@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <link rel="icon" type="image/svg+xml" href="/image/logo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+  <header class="header">
+    <a href="/index.html" class="logo" aria-label="Beranda">
+      <img src="/image/logo.svg" alt="Logo KA">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="/index.html">Beranda</a>
+      <a href="/pages/portofolio.html" class="active">Portofolio</a>
+      <a href="/pages/sertifikat.html">Sertifikat</a>
+      <a href="/index.html#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="portofolio" class="section">
+      <h2 class="section-title">Portofolio</h2>
+      <p class="section-desc">Beberapa proyek yang pernah saya kerjakan.</p>
+      <svg class="underline-scribble" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true">
+        <path class="l1" d="M2 9 C40 5, 120 4, 198 8" />
+        <path class="l2" d="M34 19 C64 16, 100 15, 138 18" />
+      </svg>
+      
+      <br>
+
+      <!-- Solo Techno Incubator -->
+      <h2>
+        Solo Techno Incubator (Sistem Inkubator dan Bisnis Teknologi)
+        <!-- Ornamen Judul -->
+        <svg class="title-ornament" viewBox="0 30 84 156" aria-hidden="true">
+          <!-- besar (atas): runcing kiri bawah, bulat kanan atas -->
+          <path d="M6 108 C10 80 30 52 62 40 C74 36 76 48 70 62 C58 88 32 108 6 108 Z" />
+          <!-- kecil (tengah) -->
+          <path d="M28 122 C38 112 56 107 68 110 C76 112 76 124 68 127 C56 130 38 128 28 122 Z" />
+          <!-- sedang (bawah): runcing kiri atas, bulat kanan bawah -->
+          <path d="M6 134 C30 134 52 148 56 166 C57 178 46 180 36 176 C20 168 8 152 6 134 Z" />
+        </svg>
+      </h2> <br>
+      <p class="project-desc">
+        Website Solo Techno Incubator ini menyediakan informasi yang memuat gambaran lengkap tentang profil perusahaan, rangkaian program inkubasi yang ditawarkan, serta berita dan informasi terbaru seputar kegiatan yang berlangsung. Selain itu, website ini juga menghadirkan beragam layanan yang dirancang untuk mendukung kebutuhan para peserta inkubasi maupun mitra yang bekerja sama, sehingga mereka dapat mengakses informasi dan layanan tersebut dengan lebih mudah dan terpadu.
+      </p>
+      <ul class="tech-list" aria-label="Teknologi yang digunakan">
+        <li>Next.js</li>
+        <li>Express.js</li>
+        <li>JavaScript</li>
+        <li>MySQL</li>
+      </ul>
+      <button type="button" class="demo-link" data-video="https://drive.google.com/file/d/18Bo-PpUK2gezhHHNCi2yi8UMK6QklVIj/preview" aria-label="Lihat Demo Solo Techno Incubator">
+        <span class="demo-icon">&#9654;</span>
+        Lihat Demo Solo Techno Incubator
+      </button> 
+      
+      <br><br>
+
+     <div class="grid">
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-ibt/landing-page-st-ibt.png" alt="Tampilan Landing Page"> 
+          </div>
+          <h3>Landing Page</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-ibt/admin-st-ibt.png" alt="Tampilan Admin"> 
+          </div>
+          <h3>Tampilan Admin</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-ibt/program-st-ibt.png" alt="Tampilan Program"> 
+          </div>
+          <h3>Tampilan Program</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-ibt/tenant-st-ibt.png" alt="Tampilan Tenant"> 
+          </div>
+          <h3>Tampilan Tenant</h3>
+          </article>
+        
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-ibt/mitra-st-ibt.png" alt="Tampilan Mitra"> 
+          </div>
+          <h3>Tampilan Mitra</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-ibt/event-st-ibt.png" alt="Tampilan Event"> 
+          </div>
+          <h3>Tampilan Event</h3>
+        </article>
+      </div>
+
+      <br> 
+
+      <!-- garis pemisah dengan ornamen -->
+      <div class="divider divider-porto" aria-hidden="true">
+        <span class="line"></span>
+        <svg class="ornament" viewBox="0 0 120 40" aria-hidden="true">
+          <path d="M60 4 C54 12, 54 20, 60 26 C66 20, 66 12, 60 4 Z" />
+          <path d="M60 26 C50 24, 42 14, 30 16 C38 18, 44 26, 54 30 C56 31, 58 30, 60 26 Z" />
+          <path d="M60 26 C70 24, 78 14, 90 16 C82 18, 76 26, 66 30 C64 31, 62 30, 60 26 Z" />
+          <path d="M60 30 C56 34, 56 37, 60 38 C64 37, 64 34, 60 30 Z" />
+          <circle cx="20" cy="20" r="2.5" />
+          <circle cx="100" cy="20" r="2.5" />
+        </svg>
+        <span class="line"></span>
+      </div>
+
+      <br>
+
+      <!-- Solo Techno-CBT -->
+      <h2>
+        Solo Techno-CBT (Sistem Computer Based Test)
+        <!-- Ornamen Judul -->
+        <svg class="title-ornament" viewBox="0 30 84 156" aria-hidden="true">
+          <!-- besar (atas): runcing kiri bawah, bulat kanan atas -->
+          <path d="M6 108 C10 80 30 52 62 40 C74 36 76 48 70 62 C58 88 32 108 6 108 Z" />
+          <!-- kecil (tengah) -->
+          <path d="M28 122 C38 112 56 107 68 110 C76 112 76 124 68 127 C56 130 38 128 28 122 Z" />
+          <!-- sedang (bawah): runcing kiri atas, bulat kanan bawah -->
+          <path d="M6 134 C30 134 52 148 56 166 C57 178 46 180 36 176 C20 168 8 152 6 134 Z" />
+        </svg>
+      </h2> <br>
+      <p class="project-desc">
+        Website Solo Techno-CBT merupakan media informasi dan pemasaran digital untuk memperkenalkan layanan, menampilkan pilihan paket Computer-Based (CBT) dan Integrated School Management System (ISMS), serta menyampaikan informasi produk dan penawaran kepada calon pelanggan.
+      </p>
+      <ul class="tech-list" aria-label="Teknologi yang digunakan">
+        <li>PHP (Laravel)</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>MySQL</li>
+      </ul>
+      <button type="button" class="demo-link" data-video="https://drive.google.com/file/d/1V9yctANEWhNbgpjJ40KJeqvQWznviM0F/preview" aria-label="Lihat Demo Solo Techno-CBT">
+        <span class="demo-icon">&#9654;</span>
+        Lihat Demo Solo Techno-CBT
+      </button> 
+
+      <br><br>
+
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-cbt/landing-page-st-cbt.png" alt="Tampilan Landing Page"> 
+          </div>
+          <h3>Landing Page</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-cbt/opsi-paket-st-cbt.png" alt="Tampilan Opsi Paket"> 
+          </div>
+          <h3>Tampilan Opsi Paket</h3>
+        </article>
+        
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-cbt/keunggulan-st-cbt.png" alt="Tampilan Keunggulan Solo Techno-CBT"> 
+          </div>
+          <h3>Tampilan Keunggulan Solo Techno-CBT</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-cbt/faq-st-cbt.png" alt="Tampilan FAQ"> 
+          </div>
+          <h3>Tampilan FAQ</h3>
+          </article>
+      </div>
+
+      <br> 
+      
+      <!-- garis pemisah dengan ornamen -->
+      <div class="divider divider-porto" aria-hidden="true">
+        <span class="line"></span>
+        <svg class="ornament" viewBox="0 0 120 40" aria-hidden="true">
+          <path d="M60 4 C54 12, 54 20, 60 26 C66 20, 66 12, 60 4 Z" />
+          <path d="M60 26 C50 24, 42 14, 30 16 C38 18, 44 26, 54 30 C56 31, 58 30, 60 26 Z" />
+          <path d="M60 26 C70 24, 78 14, 90 16 C82 18, 76 26, 66 30 C64 31, 62 30, 60 26 Z" />
+          <path d="M60 30 C56 34, 56 37, 60 38 C64 37, 64 34, 60 30 Z" />
+          <circle cx="20" cy="20" r="2.5" />
+          <circle cx="100" cy="20" r="2.5" />
+        </svg>
+        <span class="line"></span>
+      </div>
+
+      <br>
+
+      <!-- Sipograf (Sistem Posyandu dengan Grafik KMS) -->
+      <h2>
+        Sipograf (Sistem Posyandu dengan Grafik KMS)
+        <!-- Ornamen Judul -->
+        <svg class="title-ornament" viewBox="0 30 84 156" aria-hidden="true">
+          <!-- besar (atas): runcing kiri bawah, bulat kanan atas -->
+          <path d="M6 108 C10 80 30 52 62 40 C74 36 76 48 70 62 C58 88 32 108 6 108 Z" />
+          <!-- kecil (tengah) -->
+          <path d="M28 122 C38 112 56 107 68 110 C76 112 76 124 68 127 C56 130 38 128 28 122 Z" />
+          <!-- sedang (bawah): runcing kiri atas, bulat kanan bawah -->
+          <path d="M6 134 C30 134 52 148 56 166 C57 178 46 180 36 176 C20 168 8 152 6 134 Z" />
+        </svg>
+      </h2> <br>
+      <p class="project-desc">
+        Sipograf merupakan website untuk pencatatan dan pengelolaan data balita serta visualisasi Kartu Menuju Sehat (KMS) dalam bentuk grafik pertumbuhan. Website ini ditujukan untuk mendukung pemantauan pertumbuhan dan status gizi balita di Posyandu secara lebih efisien, terstruktur, dan akurat.
+      </p>
+      <ul class="tech-list" aria-label="Teknologi yang digunakan">
+        <li>PHP</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>MySQL</li>
+      </ul>
+      <button type="button" class="demo-link" data-video="https://drive.google.com/file/d/1dwWTaqZOckIkgg4-A1tRHTU38sxtos5v/preview" aria-label="Lihat Demo Sipograf (Sistem Posyandu dengan Grafik KMS)">
+        <span class="demo-icon">&#9654;</span>
+        Lihat Demo Sipograf (Sistem Posyandu dengan Grafik KMS)
+      </button> 
+
+      <br><br>
+
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/sipograf/landing-page-sipograf.png" alt="Tampilan Landing Page"> 
+          </div>
+          <h3>Landing Page</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/sipograf/grafik-kms-sipograf.png" alt="Tampilan Grafik KMS"> 
+          </div>
+          <h3>Tampilan Grafik KMS (Kartu Menuju Sehat)</h3>
+        </article>
+        
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/sipograf/poster-sipograf.png" alt="Poster Sipograf"> 
+          </div>
+          <h3>Poster Sipograf</h3>
+        </article>
+      </div>
+
+      <br> 
+      
+      <!-- garis pemisah dengan ornamen -->
+      <div class="divider divider-porto" aria-hidden="true">
+        <span class="line"></span>
+        <svg class="ornament" viewBox="0 0 120 40" aria-hidden="true">
+          <path d="M60 4 C54 12, 54 20, 60 26 C66 20, 66 12, 60 4 Z" />
+          <path d="M60 26 C50 24, 42 14, 30 16 C38 18, 44 26, 54 30 C56 31, 58 30, 60 26 Z" />
+          <path d="M60 26 C70 24, 78 14, 90 16 C82 18, 76 26, 66 30 C64 31, 62 30, 60 26 Z" />
+          <path d="M60 30 C56 34, 56 37, 60 38 C64 37, 64 34, 60 30 Z" />
+          <circle cx="20" cy="20" r="2.5" />
+          <circle cx="100" cy="20" r="2.5" />
+        </svg>
+        <span class="line"></span>
+      </div>
+
+      <br>
+
+      <!-- Solo Techno Court (Sistem Reservasi Lapangan Olahraga) -->
+      <h2>
+        Solo Techno Court (Sistem Reservasi Lapangan Olahraga)
+        <!-- Ornamen Judul -->
+        <svg class="title-ornament" viewBox="0 30 84 156" aria-hidden="true">
+          <!-- besar (atas): runcing kiri bawah, bulat kanan atas -->
+          <path d="M6 108 C10 80 30 52 62 40 C74 36 76 48 70 62 C58 88 32 108 6 108 Z" />
+          <!-- kecil (tengah) -->
+          <path d="M28 122 C38 112 56 107 68 110 C76 112 76 124 68 127 C56 130 38 128 28 122 Z" />
+          <!-- sedang (bawah): runcing kiri atas, bulat kanan bawah -->
+          <path d="M6 134 C30 134 52 148 56 166 C57 178 46 180 36 176 C20 168 8 152 6 134 Z" />
+        </svg>
+      </h2> <br>
+      <p class="project-desc">
+        Solo Techno Court (ST-Court) merupakan desain UI/UX untuk website reservasi lapangan olahraga (Basket dan Futsal) di Solo Technopark yang menyediakan informasi fasilitas, berita olahraga, jadwal dan ketersediaan lapangan, serta layanan reservasi online. Dilengkapi dengan dashboard administrasi untuk memantau statistik reservasi serta mengelola reservasi, jadwal, dan akun pengguna.
+      </p>
+      <ul class="tech-list" aria-label="Teknologi yang digunakan">
+        <li>Figma - (UI/UX Design)</li>
+      </ul>
+      <button type="button" class="demo-link" data-video="https://drive.google.com/file/d/15btpLvb1JNeBCN75uj_f05FRVE2XFky3/preview" aria-label="Lihat Demo Solo Techno Court (Sistem Reservasi Lapangan Olahraga)">
+        <span class="demo-icon">&#9654;</span>
+        Lihat Demo Solo Techno Court (Sistem Reservasi Lapangan Olahraga)
+      </button> 
+
+      <br><br>
+
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-court/landing-page-st-court.jpg" alt="Tampilan Landing Page"> 
+          </div>
+          <h3>Landing Page</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-court/dashboard-admin-st-court.jpg" alt="Tampilan Dashboard Admin"> 
+          </div>
+          <h3>Dashboard Admin</h3>
+        </article>
+        
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-court/jadwal-lapangan-olahraga-st-court.jpg" alt="Jadwal Lapangan Olahraga"> 
+          </div>
+          <h3>Jadwal Lapangan Olahraga</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/st-court/reservasi-lapangan-olahraga-st-court.jpg" alt="Reservasi Lapangan Olahraga"> 
+          </div>
+          <h3>Reservasi Lapangan Olahraga</h3>
+        </article>
+      </div>
+
+      <br> 
+
+      <!-- garis pemisah dengan ornamen -->
+      <div class="divider divider-porto" aria-hidden="true">
+        <span class="line"></span>
+        <svg class="ornament" viewBox="0 0 120 40" aria-hidden="true">
+          <path d="M60 4 C54 12, 54 20, 60 26 C66 20, 66 12, 60 4 Z" />
+          <path d="M60 26 C50 24, 42 14, 30 16 C38 18, 44 26, 54 30 C56 31, 58 30, 60 26 Z" />
+          <path d="M60 26 C70 24, 78 14, 90 16 C82 18, 76 26, 66 30 C64 31, 62 30, 60 26 Z" />
+          <path d="M60 30 C56 34, 56 37, 60 38 C64 37, 64 34, 60 30 Z" />
+          <circle cx="20" cy="20" r="2.5" />
+          <circle cx="100" cy="20" r="2.5" />
+        </svg>
+        <span class="line"></span>
+      </div>
+
+      <br>
+
+      <!-- Prediksi Emisi Karbon Dioksida (CO₂) dan Rekomendasi Kendaraan Rendah Emisi -->
+      <h2>
+        Prediksi Emisi Karbon Dioksida (CO₂) dan Rekomendasi Kendaraan Rendah Emisi
+        <!-- Ornamen Judul -->
+        <svg class="title-ornament" viewBox="0 30 84 156" aria-hidden="true">
+          <!-- besar (atas): runcing kiri bawah, bulat kanan atas -->
+          <path d="M6 108 C10 80 30 52 62 40 C74 36 76 48 70 62 C58 88 32 108 6 108 Z" />
+          <!-- kecil (tengah) -->
+          <path d="M28 122 C38 112 56 107 68 110 C76 112 76 124 68 127 C56 130 38 128 28 122 Z" />
+          <!-- sedang (bawah): runcing kiri atas, bulat kanan bawah -->
+          <path d="M6 134 C30 134 52 148 56 166 C57 178 46 180 36 176 C20 168 8 152 6 134 Z" />
+        </svg>
+      </h2> <br>
+      <p class="project-desc">
+        Proyek machine learning untuk memprediksi emisi karbon dioksida (CO₂) kendaraan dan merekomendasikan kendaraan rendah emisi menggunakan Random Forest Regression dan Content-Based Filtering. Dataset dari Kaggle diolah melalui data cleaning, encoding, dan split data sebelum pelatihan model. Kinerja model dievaluasi dengan MAE, RMSE, dan R², serta divisualisasikan melalui grafik perbandingan nilai aktual vs prediksi, feature importance (Mean Decrease Impurity), dan residual plot. Pada implementasinya, pengguna memasukkan spesifikasi mesin untuk mendapatkan prediksi emisi CO₂, disertai tabel top 10 rekomendasi kendaraan dengan emisi lebih rendah dari hasil prediksi yang sesuai dengan spesifikasi input.
+      </p>
+      <ul class="tech-list" aria-label="Teknologi yang digunakan">
+        <li>Google Colab</li> 
+        <li>Python</li>
+        <li>Scikit-learn</li>
+        <li>Pandas</li>
+        <li>NumPy</li>
+        <li>Matplotlib</li> 
+      </ul>
+      <button type="button" class="demo-link" data-video="https://drive.google.com/file/d/10zGVtHYuq9BcvpNzftjE6m9vZW61TNqw/preview" aria-label="Lihat Demo Prediksi Emisi Karbon Dioksida (CO₂) dan Rekomendasi Kendaraan Rendah Emisi">
+        <span class="demo-icon">&#9654;</span>
+        Lihat Demo Prediksi Emisi Karbon Dioksida (CO₂) dan Rekomendasi Kendaraan Rendah Emisi
+      </button> 
+
+      <br><br>
+
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/co2-emissions/implementasi.jpg" alt="Tampilan Implementasi"> 
+          </div>
+          <h3>Tampilan Implementasi</h3>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/co2-emissions/split-data.png" alt="Tampilan Pembagian Data (Split Data)"> 
+          </div>
+          <h3>Tampilan Pembagian Data (Split Data)</h3>
+        </article>
+        
+        <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/co2-emissions/training-model.jpg" alt="Tampilan Pelatihan Model (Training Model)"> 
+          </div>
+          <h3>Tampilan Pelatihan Model (Training Model)</h3>
+        </article>
+
+         <article class="card reveal">
+          <div class="card-thumb"> 
+            <img src="/image/co2-emissions/hasil-evaluasi-model.jpg" alt="Tampilan Hasil Evaluasi Model"> 
+          </div>
+          <h3>Tampilan Hasil Evaluasi Model</h3>
+        </article>
+      </div>
+
+      <br>
+
+      <!-- TOMBOL KEMBALI -->
+      <div class="card-action">
+        <a href="/index.html" class="btn btn-back">Kembali</a>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Kristian Abel Baptista</p>
+  </footer>
+
+  <!-- TOMBOL KE ATAS -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- POPUP GAMBAR -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-box">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Tutup gambar">&times;</button>
+      <img src="" alt="" id="lightboxImg">
+    </div>
+  </div>
+
+  <!-- POPUP VIDEO -->
+  <div class="video-modal" id="videoModal" aria-hidden="true">
+    <div class="video-box">
+      <button class="video-close" id="videoClose" aria-label="Tutup video">&times;</button>
+      <iframe id="videoFrame" src="" title="Video demo" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <script src="/js/script.js"></script>
+  
+  <!-- otomatis menyesuaikan tahun secara real-time di footer -->
+  <script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
